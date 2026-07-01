@@ -1,10 +1,3 @@
-
-Internship Details
-Name: G K Jeeva
-Intern ID: CITS3332
-Domain: DevOps
-Duration: 3rdJune 2026 – 1stJuly 2026
-
 # Kubernetes Local Cluster Using Minikube
 
 ## 📌 Project Overview
@@ -253,7 +246,7 @@ minikube delete
 
 ## 2. Kubernetes Node
 
-![Kubernetes Node](02-screenshots/get-nodes.png)
+![Kubernetes Node](screenshots/02-get-nodes.png)
 
 ---
 
