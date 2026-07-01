@@ -1,3 +1,4 @@
+
 Internship Details
 Name: G K Jeeva
 Intern ID: CITS3332
@@ -276,7 +277,7 @@ minikube delete
 
 ## 6. Scaling Deployment
 
-![Scaling](screenshots/07-scale-deployment.png)
+![Scaling](screenshots/07-scale-replicas.png)
 
 ---
 
